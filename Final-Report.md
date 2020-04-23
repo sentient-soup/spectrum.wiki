@@ -64,6 +64,8 @@ Moving into the future, I fully intend on seeing this product through to being a
 
 In doing this project I felt a real appreciation for an art that I used to despise. I used to loath web development, viewing it as a _lesser_ form of programming. I thought truly impressive and beautiful code could only be written in lower-level languages such as C++ or C#. While I'll never lose my love for application programming and truly object-oriented languages, I have since begun to enjoy web dev and, in part through this project, hope to continue working on the web.
 
+<sub>For evidence of each task see [this](https://drive.google.com/drive/folders/1WYzPDBEB6EiIpzT7PotoktDTD1pnTpP0) google drive folder</sub>
+
 ## Final Product [![Generic badge](https://img.shields.io/badge/Version-0.9-green.svg)](https://github.com/euthyphro666/spectrum/releases/tag/v0.9.0) 
 
 Live Website* - https://spectrum.joshhess.dev 
