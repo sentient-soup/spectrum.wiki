@@ -38,10 +38,10 @@ This is the final report for the capstone project Spectrum by Josh Hess.
   - Since the map saves the characters as a layer within the map the characters are always viewable from the map editor or the viewer screen.
 
 - Player - Similar to basic viewing but allows simple interaction with the map. At a minimum the ability to move around their player.
-  - Not done!
+  - Once a player has entered a session, the player can then control playable characters. A character can be set to be playable from the character creation screen.
 
 - Game Master - Like player but allows complete interaction with the map. Additionally, any game master notes are only visible to the game master viewing mode.
-  - Same as the above.
+  - The game master has identical controls as the player, except they are not limited to only playable characters. Thus the game master can move around any character on the map during a session.
 
 ### Tertiary Objectives
 - Complete synchronization across all viewer modes in the same campaign.
@@ -64,10 +64,14 @@ Moving into the future, I fully intend on seeing this product through to being a
 
 In doing this project I felt a real appreciation for an art that I used to despise. I used to loath web development, viewing it as a _lesser_ form of programming. I thought truly impressive and beautiful code could only be written in lower-level languages such as C++ or C#. While I'll never lose my love for application programming and truly object-oriented languages, I have since begun to enjoy web dev and, in part through this project, hope to continue working on the web.
 
-## Final Product
+## Final Product [![Generic badge](https://img.shields.io/badge/Version-0.9-green.svg)](https://github.com/euthyphro666/spectrum/releases/tag/v0.9.0) 
 
-Live Website - https://spectrum.joshhess.dev <br />
-Final Package - https://github.com/euthyphro666/spectrum/releases
+Live Website* - https://spectrum.joshhess.dev <br />
+Final Package - https://github.com/euthyphro666/spectrum/releases <br />
+Final Presentation** - https://www.youtube.com/watch?v=MHhtouS-pr4
+
+<sub>*Please note that at the time of writing this (10:00PM 04/22/20) the DNS proliferation of the live website hasn't finished. It can take up to 24 hours before the website is seen everywhere on the internet.<br />
+**Also, the quality of the video may be terrible for roughly 24 hours until youtube finishes processing the HD versions.</sub>
 
 ## Final Breakdown
 
@@ -81,7 +85,8 @@ Final Package - https://github.com/euthyphro666/spectrum/releases
 
 | Lines of Code | Project |
 | -- | -- |
-|  | Frontend |
-|  | Backend |
-|  | Showcase Site |
+| 3,870 | Frontend |
+| 1,780 | Backend |
+| 904 | Showcase Site |
+| __6,554__ | __Total__ |
 
