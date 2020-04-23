@@ -68,10 +68,10 @@ In doing this project I felt a real appreciation for an art that I used to despi
 
 ## Final Product [![Generic badge](https://img.shields.io/badge/Version-0.9-green.svg)](https://github.com/euthyphro666/spectrum/releases/tag/v0.9.0) 
 
-Live Website* - https://spectrum.joshhess.dev 
+Live Website* - https://spectrum.joshhess.dev  <br />
 Final Source - https://github.com/euthyphro666/spectrum/tree/v0.9.0 <br />
 Final Package - https://github.com/euthyphro666/spectrum/releases <br />
-Final Presentation** - https://www.youtube.com/watch?v=MHhtouS-pr4 <br />
+Final Presentation** - https://www.youtube.com/watch?v=MHhtouS-pr4
 
 <sub>*Please note that at the time of writing this (10:00PM 04/22/20) the DNS proliferation of the live website hasn't finished. It can take up to 24 hours before the website is seen everywhere on the internet.<br />
 **Also, the quality of the video may be terrible for roughly 24 hours until youtube finishes processing the HD versions.</sub>
