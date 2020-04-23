@@ -1,5 +1,3 @@
-# Final Report
-
 This is the final report for the capstone project Spectrum by Josh Hess.
 
 ## Contract Evaluation
